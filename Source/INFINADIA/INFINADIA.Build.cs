@@ -1,0 +1,14 @@
+using UnrealBuildTool;
+
+public class INFINADIA : ModuleRules
+{
+    public INFINADIA(ReadOnlyTargetRules Target) : base(Target)
+    {
+        PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
+        PublicDependencyModuleNames.AddRange(new string[]
+        {
+            "Core", "CoreUObject", "Engine", "InputCore", "EnhancedInput",
+            "Json", "JsonUtilities"
+        });
+    }
+}
